@@ -24,9 +24,7 @@ Formally started 2 ongoing initiatives:
     
 ## Action Items
 
-- Feedback
-
-[Submit issue](https://github.com/roxberry/sjsl/issues)
+- Feedback [Submit issue](https://github.com/roxberry/sjsl/issues)
 
 
 
