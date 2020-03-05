@@ -4,13 +4,14 @@
 
 36 updates - schedule, coach suspensions, tournaments, rules
 
-formally started 3 ongoing initiatives
-    - Protocol
-    document information policy, procedures (e.g. Voorhees coach submits ticket on GotSport request for changing head / assistant coach and also info about SafeSecure certification.  Documenting the stuff you know, but new folks might not.q
+Formally started 2 ongoing initiatives
 
-    - Modernization
-    current site: implemented source control for site changes, for rollback and tracking. added reusable components, css for consistency in markup and code.
-    new site: checking out functionality, schedule system.
+- Protocol
+    Document information policy, procedures (e.g. Voorhees coach submits ticket on GotSport request for changing head / assistant coach and also info about SafeSecure certification.  Documenting the stuff you know, but new folks might not.q
+
+- Modernization
+    Current site: implemented source control for site changes, for rollback and tracking. added reusable components, css for consistency in markup and code.
+    New site: checking out functionality, schedule system.
     
 ## Open Items
 
