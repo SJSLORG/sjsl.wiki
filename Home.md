@@ -6,6 +6,7 @@
 ## Initiatives
 
 ### Protocol Initiative
+https://github.com/roxberry/sjsl/projects/1
 
 #### Goals Q1 2020
 - Document SOP for normal functions
@@ -14,6 +15,7 @@
 - Coordinate online media tools
 
 ### Modernization Initiative
+https://github.com/roxberry/sjsl/projects/2
 
 #### Goals Q1 2020
 - Incremental clean up and standardization of existing GotSoccer Website.
