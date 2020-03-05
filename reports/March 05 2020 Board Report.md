@@ -8,7 +8,7 @@ Formally started 2 ongoing initiatives:
 
 - [Protocol Initiative](https://github.com/roxberry/sjsl/projects/1)
 
-    Document information policy, procedures (e.g. Voorhees coach submits ticket on GotSport request for changing head / assistant coach and also info about SafeSecure certification.  Documenting the stuff you know, but new folks might not.q
+    Document information policy, procedures (e.g. Voorhees coach submits ticket on GotSport request for changing head / assistant coach and also info about SafeSecure certification.  Documenting the stuff you know, but new folks might not. Q&A.
 
 - [Modernization Initiative](https://github.com/roxberry/sjsl/projects/2)
 
