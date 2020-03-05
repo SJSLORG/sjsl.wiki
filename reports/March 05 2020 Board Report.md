@@ -4,12 +4,14 @@
 
 36 updates - schedule, coach suspensions, tournaments, rules
 
-Formally started 2 ongoing initiatives
+Formally started 2 ongoing initiatives:
 
 - Protocol
+
     Document information policy, procedures (e.g. Voorhees coach submits ticket on GotSport request for changing head / assistant coach and also info about SafeSecure certification.  Documenting the stuff you know, but new folks might not.q
 
 - Modernization
+
     Current site: implemented source control for site changes, for rollback and tracking. added reusable components, css for consistency in markup and code.
     New site: checking out functionality, schedule system.
     
@@ -23,6 +25,8 @@ Formally started 2 ongoing initiatives
 ## Action Items
 
 - Feedback
+
+[Submit issue](https://github.com/roxberry/sjsl/issues)
 
 
 
