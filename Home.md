@@ -21,4 +21,4 @@
 - Integrate source control for tracking, backup and recovery.  Currently GotSoccer website does not have any integrated file system or CI/CD.
 
 ## Board Reports
-[March 05 2020](/reporst/March 05 2020 Board Report)
+[March 05 2020](March-05-2020-Board-Report)
