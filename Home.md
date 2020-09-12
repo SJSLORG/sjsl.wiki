@@ -12,7 +12,7 @@
 
 https://github.com/roxberry/sjsl/projects/1
 
-#### Goals Q1 2020
+#### Goals Q3 2020
 
 - Document SOP for normal functions
 - Introduce automation
@@ -23,7 +23,7 @@ https://github.com/roxberry/sjsl/projects/1
 
 https://github.com/roxberry/sjsl/projects/2
 
-#### Goals Q1 2020
+#### Goals Q3 2020
 
 - Incremental clean up and standardization of existing GotSoccer Website.
 - Introduce reusable components, e.g. CSS, HTML templates
